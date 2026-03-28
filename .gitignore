@@ -1,0 +1,19 @@
+# Ignore editor config
+.vscode/
+
+# System files
+Thumbs.db
+.DS_Store
+
+# Node
+node_modules/
+
+# Logs
+*.log
+
+# Build
+/dist
+/build
+
+# Personal env
+.env
